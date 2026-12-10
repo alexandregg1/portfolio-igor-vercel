@@ -4,12 +4,17 @@
 
 const translations = {
     pt: {
+        skipToContent: "Pular para o conteúdo",
+        loadingProfile: "CARREGANDO PERFIL...",
+        loadingReady: "PRONTO!",
+        loadingSkip: "CLIQUE OU ESC PARA PULAR",
+
         // Navegação
         home: "Início",
         skills: "Habilidades",
         projects: "Projetos",
-        services: "Serviços",
         experience: "Experiência",
+        certificates: "Certificados",
         about: "Sobre",
         contact: "Contato",
 
@@ -23,8 +28,8 @@ const translations = {
         // Títulos das seções
         sectionSkills: "Habilidades",
         sectionProjects: "Projetos",
-        sectionServices: "Serviços",
         sectionExperience: "Experiência Profissional",
+        sectionCertificates: "Certificados",
         sectionAbout: "Sobre Mim",
         sectionContact: "Entre em Contato",
 
@@ -42,29 +47,41 @@ const translations = {
         project4Desc: "Desenvolvimento de um site para análise automatizada de currículos com integração da Gemini AI para fornecer feedback inteligente sobre candidaturas.",
 
         // Links dos projetos
-        videoPresentation: "Video Apresentativo",
+        videoPresentation: "Vídeo Apresentativo",
         demo: "Demo",
         code: "Repositório",
 
-        // Serviços
-        service1Title: "Desenvolvimento Front-end",
-        service1Desc: "Criação de interfaces modernas e responsivas usando HTML, CSS, JavaScript e frameworks como Bootstrap.",
-        service2Title: "Websites Responsivos",
-        service2Desc: "Desenvolvimento de sites que funcionam perfeitamente em todos os dispositivos e tamanhos de tela.",
-        service3Title: "Manutenção e Suporte",
-        service3Desc: "Suporte técnico, correção de problemas e manutenção preventiva de sistemas e infraestrutura.",
-
         // Experiência
+        exp1Date: "ABR 2025 – ATUAL",
         exp1Title: "Analista de T.I",
         exp1Desc1: "Suporte técnico a sistemas e infraestrutura de TI",
         exp1Desc2: "Apoio na resolução de problemas relacionados a hardware e software",
         exp1Desc3: "Manutenção preventiva e corretiva de equipamentos",
+        exp2Date: "SET 2024 – DEZ 2024",
         exp2Title: "Caixa",
         exp2Desc1: "Atendimento ao cliente no caixa, garantindo precisão e eficiência nas transações",
+        exp3Date: "2023 – ATUAL",
         exp3Title: "Freelancer",
         exp3Subtitle: "Produção de Websites",
         exp3Desc1: "Desenvolvimento de sites personalizados, incluindo planejamento, design responsivo e implementação",
         exp3Desc2: "Experiência em gerenciamento de projetos e entrega de soluções digitais sob medida para clientes regionais",
+
+        // Certificados
+        verifyCertificate: "Verificar",
+        cert1Date: "DEZ 2026",
+        cert1Meta: "Certificado de Curso · Google Career Certificates",
+        cert2Date: "NOV 2026",
+        cert2Meta: "Declaração de Conclusão · 4h",
+        cert3Date: "NOV 2026",
+        cert3Meta: "Declaração de Conclusão · 4h",
+        cert4Date: "NOV 2026",
+        cert4Meta: "Declaração de Conclusão · 4h",
+        cert5Date: "OUT 2026",
+        cert5Meta: "Stéfano Carnevalli · 2h",
+        cert6Date: "OUT 2026",
+        cert6Meta: "Felipe Mafra · 5,5h",
+        cert7Date: "SET 2026",
+        cert7Meta: "365 Careers · 5h",
 
         // Sobre Mim
         aboutTitle: "Analista de Dados Júnior & Bacharel em Ciência da Computação",
@@ -74,40 +91,37 @@ const translations = {
         letsTalk: "Vamos Conversar",
 
         // Contato
-        location: "Localização",
-        locationText: "São Paulo, Brasil",
         email: "Email",
-        education: "Formação",
-        educationText: "Bacharelado em Ciência da Computação - UNINOVE (2023 - Presente) · Google: Foundations - Data, Data, Everywhere · Statistics for Data Science and Business Analysis - Udemy",
-        nameLabel: "Nome",
-        emailLabel: "Email",
-        subjectLabel: "Assunto",
-        messageLabel: "Mensagem",
-        namePlaceholder: "Nome",
-        emailPlaceholder: "Email",
-        subjectPlaceholder: "Assunto",
-        messagePlaceholder: "Mensagem",
-        sendMessage: "Enviar Mensagem",
+        sendEmail: "Enviar Email",
 
         // Footer
-        copyright: "© 2025 Igor Alexandre. Todos os direitos reservados.",
+        copyright: "© 2026 Igor Alexandre. Todos os direitos reservados.",
 
-        // Modal
+        // Modal & A11y
         technologiesUsed: "Tecnologias Utilizadas",
         myResponsibilities: "Minhas Responsabilidades",
         viewDemo: "Ver Demo",
         viewCode: "Ver Repositório",
         viewDashboard: "Ver Dashboard",
-        demoSoon: "Demo em Breve"
+        demoSoon: "Demo em Breve",
+        closeModalLabel: "Fechar modal",
+        openMenuLabel: "Abrir menu de navegação",
+        closeMenuLabel: "Fechar menu de navegação",
+        switchLangLabel: "Mudar idioma. Idioma atual:"
     },
 
     en: {
+        skipToContent: "Skip to content",
+        loadingProfile: "LOADING PROFILE...",
+        loadingReady: "READY!",
+        loadingSkip: "CLICK OR ESC TO SKIP",
+
         // Navigation
         home: "Home",
         skills: "Skills",
         projects: "Projects",
-        services: "Services",
         experience: "Experience",
+        certificates: "Certificates",
         about: "About",
         contact: "Contact",
 
@@ -121,12 +135,11 @@ const translations = {
         // Section Titles
         sectionSkills: "Skills",
         sectionProjects: "Projects",
-        sectionServices: "Services",
         sectionExperience: "Professional Experience",
+        sectionCertificates: "Certificates",
         sectionAbout: "About Me",
         sectionContact: "Contact",
 
-        // Projects
         // Projects
         project1Title: "League of Legends Early Game Data Analysis",
         project1Desc: "Data Analytics project investigating which factors in the first 10 minutes of ranked matches most influence victory, combining data cleaning in R, validation with SQL and an interactive Power BI dashboard.",
@@ -145,25 +158,37 @@ const translations = {
         demo: "Demo",
         code: "Repository",
 
-        // Services
-        service1Title: "Front-end Development",
-        service1Desc: "Creation of modern and responsive interfaces using HTML, CSS, JavaScript and frameworks like Bootstrap.",
-        service2Title: "Responsive Websites",
-        service2Desc: "Development of websites that work perfectly on all devices and screen sizes.",
-        service3Title: "Maintenance and Support",
-        service3Desc: "Technical support, problem fixing and preventive maintenance of systems and infrastructure.",
-
         // Experience
+        exp1Date: "APR 2025 – PRESENT",
         exp1Title: "IT Analyst",
         exp1Desc1: "Technical support for systems and IT infrastructure",
         exp1Desc2: "Assistance in resolving hardware and software related issues",
         exp1Desc3: "Preventive and corrective equipment maintenance",
+        exp2Date: "SEP 2024 – DEC 2024",
         exp2Title: "Cashier",
         exp2Desc1: "Customer service at the cashier, ensuring accuracy and efficiency in transactions",
+        exp3Date: "2023 – PRESENT",
         exp3Title: "Freelancer",
         exp3Subtitle: "Website Production",
         exp3Desc1: "Development of custom websites, including planning, responsive design and implementation",
         exp3Desc2: "Experience in project management and delivery of customized digital solutions for regional clients",
+
+        // Certificates
+        verifyCertificate: "Verify",
+        cert1Date: "DEC 2026",
+        cert1Meta: "Course Certificate · Google Career Certificates",
+        cert2Date: "NOV 2026",
+        cert2Meta: "Statement of Accomplishment · 4h",
+        cert3Date: "NOV 2026",
+        cert3Meta: "Statement of Accomplishment · 4h",
+        cert4Date: "NOV 2026",
+        cert4Meta: "Statement of Accomplishment · 4h",
+        cert5Date: "OCT 2026",
+        cert5Meta: "Stéfano Carnevalli · 2h",
+        cert6Date: "OCT 2026",
+        cert6Meta: "Felipe Mafra · 5.5h",
+        cert7Date: "SEP 2026",
+        cert7Meta: "365 Careers · 5h",
 
         // About Me
         aboutTitle: "Junior Data Analyst & Computer Science Graduate",
@@ -173,40 +198,37 @@ const translations = {
         letsTalk: "Let's Talk",
 
         // Contact
-        location: "Location",
-        locationText: "São Paulo, Brazil",
         email: "Email",
-        education: "Education",
-        educationText: "Bachelor's in Computer Science - UNINOVE (2023 - Present) · Google: Foundations - Data, Data, Everywhere · Statistics for Data Science and Business Analysis - Udemy",
-        nameLabel: "Name",
-        emailLabel: "Email",
-        subjectLabel: "Subject",
-        messageLabel: "Message",
-        namePlaceholder: "Name",
-        emailPlaceholder: "Email",
-        subjectPlaceholder: "Subject",
-        messagePlaceholder: "Message",
-        sendMessage: "Send Message",
+        sendEmail: "Send Email",
 
         // Footer
-        copyright: "© 2025 Igor Alexandre. All rights reserved.",
+        copyright: "© 2026 Igor Alexandre. All rights reserved.",
 
-        // Modal
+        // Modal & A11y
         technologiesUsed: "Technologies Used",
         myResponsibilities: "My Responsibilities",
         viewDemo: "View Demo",
         viewCode: "View Repository",
         viewDashboard: "View Dashboard",
-        demoSoon: "Demo Coming Soon"
+        demoSoon: "Demo Coming Soon",
+        closeModalLabel: "Close modal",
+        openMenuLabel: "Open navigation menu",
+        closeMenuLabel: "Close navigation menu",
+        switchLangLabel: "Change language. Current language:"
     },
 
     es: {
+        skipToContent: "Saltar al contenido",
+        loadingProfile: "CARGANDO PERFIL...",
+        loadingReady: "¡LISTO!",
+        loadingSkip: "CLIC O ESC PARA SALTAR",
+
         // Navegación
         home: "Inicio",
         skills: "Habilidades",
         projects: "Proyectos",
-        services: "Servicios",
         experience: "Experiencia",
+        certificates: "Certificados",
         about: "Sobre",
         contact: "Contacto",
 
@@ -220,12 +242,11 @@ const translations = {
         // Títulos de secciones
         sectionSkills: "Habilidades",
         sectionProjects: "Proyectos",
-        sectionServices: "Servicios",
         sectionExperience: "Experiencia Profesional",
+        sectionCertificates: "Certificados",
         sectionAbout: "Sobre Mí",
         sectionContact: "Contacto",
 
-        // Proyectos
         // Proyectos
         project1Title: "Análisis de Datos - League of Legends (Early Game)",
         project1Desc: "Proyecto de Data Analytics que investiga qué factores de los primeros 10 minutos de partidas ranked influyen más en la victoria, combinando limpieza de datos en R, validación con SQL y un dashboard interactivo en Power BI.",
@@ -244,25 +265,37 @@ const translations = {
         demo: "Demo",
         code: "Repositorio",
 
-        // Servicios
-        service1Title: "Desarrollo Front-end",
-        service1Desc: "Creación de interfaces modernas y responsivas utilizando HTML, CSS, JavaScript y frameworks como Bootstrap.",
-        service2Title: "Sitios Web Responsivos",
-        service2Desc: "Desarrollo de sitios web que funcionan perfectamente en todos los dispositivos y tamaños de pantalla.",
-        service3Title: "Mantenimiento y Soporte",
-        service3Desc: "Soporte técnico, corrección de problemas y mantenimiento preventivo de sistemas e infraestructura.",
-
         // Experiencia
+        exp1Date: "ABR 2025 – ACTUAL",
         exp1Title: "Analista de T.I",
         exp1Desc1: "Soporte técnico a sistemas e infraestructura de TI",
         exp1Desc2: "Apoyo en la resolución de problemas relacionados con hardware y software",
         exp1Desc3: "Mantenimiento preventivo y correctivo de equipos",
+        exp2Date: "SEP 2024 – DIC 2024",
         exp2Title: "Cajero",
         exp2Desc1: "Atención al cliente en caja, garantizando precisión y eficiencia en las transacciones",
+        exp3Date: "2023 – ACTUAL",
         exp3Title: "Freelancer",
         exp3Subtitle: "Producción de Sitios Web",
         exp3Desc1: "Desarrollo de sitios web personalizados, incluyendo planificación, diseño responsivo e implementación",
         exp3Desc2: "Experiencia en gestión de proyectos y entrega de soluciones digitales a medida para clientes regionales",
+
+        // Certificados
+        verifyCertificate: "Verificar",
+        cert1Date: "DIC 2026",
+        cert1Meta: "Certificado de Curso · Google Career Certificates",
+        cert2Date: "NOV 2026",
+        cert2Meta: "Constancia de Finalización · 4h",
+        cert3Date: "NOV 2026",
+        cert3Meta: "Constancia de Finalización · 4h",
+        cert4Date: "NOV 2026",
+        cert4Meta: "Constancia de Finalización · 4h",
+        cert5Date: "OCT 2026",
+        cert5Meta: "Stéfano Carnevalli · 2h",
+        cert6Date: "OCT 2026",
+        cert6Meta: "Felipe Mafra · 5,5h",
+        cert7Date: "SEP 2026",
+        cert7Meta: "365 Careers · 5h",
 
         // Sobre Mí
         aboutTitle: "Analista de Datos Júnior & Graduado en Ciencias de la Computación",
@@ -272,31 +305,23 @@ const translations = {
         letsTalk: "Hablemos",
 
         // Contacto
-        location: "Ubicación",
-        locationText: "São Paulo, Brasil",
         email: "Correo",
-        education: "Formación",
-        educationText: "Licenciatura en Ciencias de la Computación - UNINOVE (2023 - Presente) · Google: Foundations - Data, Data, Everywhere · Statistics for Data Science and Business Analysis - Udemy",
-        nameLabel: "Nombre",
-        emailLabel: "Correo",
-        subjectLabel: "Asunto",
-        messageLabel: "Mensaje",
-        namePlaceholder: "Nombre",
-        emailPlaceholder: "Correo",
-        subjectPlaceholder: "Asunto",
-        messagePlaceholder: "Mensaje",
-        sendMessage: "Enviar Mensaje",
+        sendEmail: "Enviar Correo",
 
         // Footer
-        copyright: "© 2025 Igor Alexandre. Todos los derechos reservados.",
+        copyright: "© 2026 Igor Alexandre. Todos los derechos reservados.",
 
-        // Modal
+        // Modal & A11y
         technologiesUsed: "Tecnologías Utilizadas",
         myResponsibilities: "Mis Responsabilidades",
         viewDemo: "Ver Demo",
         viewCode: "Ver Repositorio",
         viewDashboard: "Ver Dashboard",
-        demoSoon: "Demo Próximamente"
+        demoSoon: "Demo Próximamente",
+        closeModalLabel: "Cerrar modal",
+        openMenuLabel: "Abrir menú de navegación",
+        closeMenuLabel: "Cerrar menú de navegación",
+        switchLangLabel: "Cambiar idioma. Idioma actual:"
     }
 };
 
@@ -306,75 +331,45 @@ const translations = {
 
 const availableLanguages = ['pt', 'en', 'es'];
 
-// Função para mudar o idioma
+function getCurrentLanguage() {
+    const saved = localStorage.getItem('preferredLanguage');
+    return availableLanguages.includes(saved) ? saved : 'pt';
+}
+
 function changeLanguage(lang) {
-    // Garantir que o idioma existe
     if (!translations[lang]) {
         lang = 'pt';
     }
 
-    // Salvar preferência
     localStorage.setItem('preferredLanguage', lang);
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
 
-    // Atualizar o atributo lang do HTML
-    document.documentElement.lang = lang;
+    const dict = translations[lang];
 
-    // Traduzir elementos com data-i18n
     document.querySelectorAll('[data-i18n]').forEach(element => {
         const key = element.getAttribute('data-i18n');
-
-        if (translations[lang] && translations[lang][key]) {
-            // Verificar se é um elemento de entrada
-            if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
-                element.placeholder = translations[lang][key];
-            } else {
-                // Para elementos HTML normais
-                element.innerHTML = translations[lang][key];
-            }
+        if (dict[key]) {
+            element.innerHTML = dict[key];
         }
     });
 
-    // Traduzir placeholders com data-i18n-placeholder
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
-        const key = element.getAttribute('data-i18n-placeholder');
-
-        if (translations[lang] && translations[lang][key]) {
-            element.placeholder = translations[lang][key];
-        }
-    });
-
-    // Traduzir labels
-    document.querySelectorAll('label[data-i18n]').forEach(label => {
-        const key = label.getAttribute('data-i18n');
-
-        if (translations[lang] && translations[lang][key]) {
-            label.textContent = translations[lang][key];
-        }
-    });
-
-    // Atualizar texto do novo botão de idioma
     const languageText = document.getElementById('languageSwitcherText');
-
     if (languageText) {
         languageText.textContent = lang.toUpperCase();
     }
 
-    // Atualizar acessibilidade do botão
     const languageSwitcher = document.getElementById('languageSwitcher');
-
     if (languageSwitcher) {
-        languageSwitcher.setAttribute(
-            'aria-label',
-            `Mudar idioma. Idioma atual: ${lang.toUpperCase()}`
-        );
-
-        languageSwitcher.setAttribute(
-            'title',
-            `Mudar idioma: ${lang.toUpperCase()}`
-        );
+        languageSwitcher.setAttribute('aria-label', `${dict.switchLangLabel} ${lang.toUpperCase()}`);
+        languageSwitcher.setAttribute('title', `${dict.switchLangLabel} ${lang.toUpperCase()}`);
     }
 
-    // Atualizar título da página
+    if (closeModal) {
+        closeModal.setAttribute('aria-label', dict.closeModalLabel);
+    }
+
+    updateMenuToggleAccessibility();
+
     document.title =
         lang === 'pt'
             ? 'Igor Alexandre | Analista de Dados'
@@ -382,17 +377,12 @@ function changeLanguage(lang) {
                 ? 'Igor Alexandre | Data Analyst'
                 : 'Igor Alexandre | Analista de Datos';
 
-    // Atualizar conteúdo do modal se estiver aberto
-    if (typeof updateModalContent === 'function') {
-        updateModalContent(lang);
-    }
+    updateModalContent(lang);
 }
 
-// Atualizar conteúdo do modal com base no idioma
 function updateModalContent(lang) {
-    const modal = document.getElementById('projectModal');
-
-    if (!modal || modal.style.display !== 'block') {
+    const modalEl = document.getElementById('projectModal');
+    if (!modalEl || modalEl.style.display !== 'block') {
         return;
     }
 
@@ -401,10 +391,8 @@ function updateModalContent(lang) {
 
     if (project) {
         const projectNumber = Number(activeProjectId);
-        modalTitle.textContent =
-            language[`project${projectNumber}Title`] || project.title;
-        modalDescription.textContent =
-            language[`project${projectNumber}Desc`] || project.description;
+        modalTitle.textContent = language[`project${projectNumber}Title`] || project.title;
+        modalDescription.textContent = language[`project${projectNumber}Desc`] || project.description;
 
         const responsibilities =
             projectResponsibilitiesTranslations[lang]?.[projectNumber] ||
@@ -418,13 +406,14 @@ function updateModalContent(lang) {
 
             item.className = 'responsibility-item';
             icon.className = 'fas fa-check-circle';
+            icon.setAttribute('aria-hidden', 'true');
             text.textContent = responsibility;
             item.append(icon, text);
             modalResponsibilities.appendChild(item);
         });
     }
 
-    modal.querySelectorAll('[data-i18n]').forEach(element => {
+    modalEl.querySelectorAll('[data-i18n]').forEach(element => {
         const key = element.getAttribute('data-i18n');
         if (language[key]) {
             element.textContent = language[key];
@@ -432,67 +421,31 @@ function updateModalContent(lang) {
     });
 }
 
-// ============================================
-// INICIALIZAÇÃO DO SISTEMA DE IDIOMAS
-// ============================================
-
 function initLanguageSystem() {
-    // Idioma salvo anteriormente
     const savedLanguage = localStorage.getItem('preferredLanguage');
-
-    // Idioma do navegador
-    const browserLanguage =
-        navigator.language ||
-        navigator.userLanguage ||
-        'pt';
-
+    const browserLanguage = navigator.language || navigator.userLanguage || 'pt';
     let initialLanguage = 'pt';
-
-    // Prioridade:
-    // 1. Idioma salvo pelo usuário
-    // 2. Idioma do navegador
-    // 3. Português como fallback
 
     if (availableLanguages.includes(savedLanguage)) {
         initialLanguage = savedLanguage;
-    } else {
-        if (browserLanguage.startsWith('en')) {
-            initialLanguage = 'en';
-        }
-
-        if (browserLanguage.startsWith('es')) {
-            initialLanguage = 'es';
-        }
+    } else if (browserLanguage.startsWith('en')) {
+        initialLanguage = 'en';
+    } else if (browserLanguage.startsWith('es')) {
+        initialLanguage = 'es';
     }
 
-    // Aplicar idioma inicial
     changeLanguage(initialLanguage);
 
-    // Botão único de alternância de idioma
-    const languageSwitcher =
-        document.getElementById('languageSwitcher');
-
+    const languageSwitcher = document.getElementById('languageSwitcher');
     if (!languageSwitcher) {
         return;
     }
 
     languageSwitcher.addEventListener('click', function () {
-        const currentLanguage =
-            localStorage.getItem('preferredLanguage') || 'pt';
-
-        const currentIndex =
-            availableLanguages.indexOf(currentLanguage);
-
-        const safeIndex =
-            currentIndex >= 0 ? currentIndex : 0;
-
-        const nextIndex =
-            (safeIndex + 1) % availableLanguages.length;
-
-        const nextLanguage =
-            availableLanguages[nextIndex];
-
-        changeLanguage(nextLanguage);
+        const currentLanguage = getCurrentLanguage();
+        const currentIndex = availableLanguages.indexOf(currentLanguage);
+        const nextIndex = (currentIndex + 1) % availableLanguages.length;
+        changeLanguage(availableLanguages[nextIndex]);
     });
 }
 
@@ -515,7 +468,6 @@ const projectsData = {
         demo: "assets/mockups/lol-dashboard.png",
         code: "https://github.com/alexandregg1/lol-data-analysis-early-game"
     },
-
     2: {
         title: "Análise Preditiva em eSports - Previsão de Vitória em LoL",
         description: "Modelo de Machine Learning que prevê o vencedor de partidas de League of Legends do cenário Challenger com base em dados dos primeiros 10 minutos, medindo o efeito \"bola de neve\" (snowball) no early game.",
@@ -543,11 +495,11 @@ const projectsData = {
         code: "https://github.com/alexandregg1/Churn-Analysis-Project"
     },
     4: {
-        title: "Plataforma de Análise de Currículos com IA",
+        title: "Lumi - Plataforma de Análise de Currículos com IA",
         description: "Desenvolvimento de um site para análise automatizada de currículos com integração da Gemini AI para fornecer feedback inteligente sobre candidaturas.",
         technologies: ["HTML", "CSS", "JavaScript", "C#", "Gemini AI API"],
         responsibilities: [
-            "Desenvolvimento do front-end responsivo com HTML, CSS e JavaScript",
+            "Desenvolvimento do front-end responsivo com HTML, CSS e JavaScript"
         ],
         demo: "https://www.youtube.com/watch?v=1DIdJb87a-A",
         code: "https://github.com/SabrynaRodrigues/lumi_project/tree/consumindoAPI"
@@ -556,28 +508,10 @@ const projectsData = {
 
 const projectResponsibilitiesTranslations = {
     pt: {
-        1: [
-            "Tratamento e limpeza de uma base com mais de 9,9 mil partidas usando R",
-            "Criação de variáveis derivadas (diferença de ouro, kills e objetivos)",
-            "Validação e consultas aos dados com SQL",
-            "Desenvolvimento de dashboard interativo no Power BI consolidando 4 dimensões de negócio",
-            "Identificação de insights: vantagem de ouro e controle de objetivos como principais fatores de vitória"
-        ],
-        2: [
-            "Extração de dados de partidas Challenger via Riot API (Match-V5) com Python",
-            "Tratamento e engenharia de features em R (remoção de outliers, criação de gold_diff, dragon_diff, etc.)",
-            "Treinamento e regularização de um classificador XGBoost em Python",
-            "Validação do modelo com split temporal (treino/validação/teste), atingindo 89,1% de acurácia no teste",
-            "Análise de importância de features para interpretar os resultados do modelo"
-        ],
-        3: [
-            "Extração e tratamento de dados do dataset Telco Customer Churn",
-            "Desenvolvimento de um modelo classificatório para prever churn",
-            "Análise de resultados e interpretação dos insights"
-        ],
-        4: [
-            "Desenvolvimento do front-end responsivo com HTML, CSS e JavaScript"
-        ]
+        1: projectsData[1].responsibilities,
+        2: projectsData[2].responsibilities,
+        3: projectsData[3].responsibilities,
+        4: projectsData[4].responsibilities
     },
     en: {
         1: [
@@ -630,23 +564,23 @@ const projectResponsibilitiesTranslations = {
 };
 
 // ============================================
-// DADOS DAS TECNOLOGIAS
+// DADOS DAS TECNOLOGIAS (DATA ANALYTICS & DEV)
 // ============================================
 
 const technologies = [
-    { name: "HTML", icon: "fab fa-html5", level: "" },
-    { name: "CSS", icon: "fab fa-css3-alt", level: "" },
-    { name: "Bootstrap", icon: "fab fa-bootstrap", level: "" },
-    { name: "JavaScript", icon: "fab fa-js", level: "" },
-    { name: "Node.js", icon: "fab fa-node-js", level: "" },
-    { name: "Python", icon: "fab fa-python", level: "" },
-    { name: "C", icon: "fas fa-code", level: "" },
-    { name: "SQL", icon: "fas fa-database", level: "" },
-    { name: "GIT", icon: "fab fa-git-alt", level: "" }
+    { name: "SQL", icon: "fas fa-database", level: "PostgreSQL · Oracle" },
+    { name: "Power BI", icon: "fas fa-chart-bar", level: "Dashboards · DAX" },
+    { name: "Python", icon: "fab fa-python", level: "Analytics · ML" },
+    { name: "R", icon: "fas fa-chart-line", level: "Estatística · EDA" },
+    { name: "PySpark", icon: "fas fa-bolt", level: "Big Data" },
+    { name: "Pandas", icon: "fas fa-table", level: "ETL · Wrangling" },
+    { name: "Scikit-learn", icon: "fas fa-brain", level: "Machine Learning" },
+    { name: "Git", icon: "fab fa-git-alt", level: "Versionamento" },
+    { name: "HTML & CSS", icon: "fas fa-code", level: "Web · Front-end" }
 ];
 
 // ============================================
-// ELEMENTOS DO MODAL
+// ELEMENTOS DO MODAL E NAVEGAÇÃO
 // ============================================
 
 const modal = document.getElementById('projectModal');
@@ -654,481 +588,331 @@ const closeModal = document.querySelector('.close-modal');
 const modalTitle = document.getElementById('modalTitle');
 const modalDescription = document.getElementById('modalDescription');
 const modalTech = document.getElementById('modalTech');
-const modalResponsibilities =
-    document.getElementById('modalResponsibilities');
+const modalResponsibilities = document.getElementById('modalResponsibilities');
 const modalDemo = document.getElementById('modalDemo');
-const modalVideo = document.getElementById('modalVideo');
 const modalCode = document.getElementById('modalCode');
+const menuToggle = document.getElementById('menuToggle');
+const navbar = document.getElementById('primaryNav');
+
 let activeProjectId = null;
+let lastFocusedElement = null;
 
 // ============================================
 // CARROSSEL INFINITO
 // ============================================
 
 function initInfiniteCarousel() {
-    const carousel =
-        document.getElementById('skillsCarousel');
-
+    const carousel = document.getElementById('skillsCarousel');
     if (!carousel) {
         return;
     }
 
-    // Duplicar os itens para criar efeito de loop infinito suave
-    const duplicatedTechnologies = [
-        ...technologies,
-        ...technologies,
-        ...technologies
-    ];
+    carousel.innerHTML = '';
 
-    duplicatedTechnologies.forEach(tech => {
-        const skillItem = document.createElement('div');
+    for (let copy = 0; copy < 3; copy++) {
+        technologies.forEach(tech => {
+            const skillItem = document.createElement('div');
+            skillItem.className = 'skill-item';
 
-        skillItem.className = 'skill-item';
+            if (copy > 0) {
+                skillItem.setAttribute('data-clone', 'true');
+                skillItem.setAttribute('aria-hidden', 'true');
+            }
 
-        skillItem.innerHTML = `
-            <div class="skill-icon">
-                <i class="${tech.icon}"></i>
-            </div>
+            skillItem.innerHTML = `
+                <div class="skill-icon" aria-hidden="true">
+                    <i class="${tech.icon}"></i>
+                </div>
+                <div class="skill-name">${tech.name}</div>
+                <div class="skill-level">${tech.level}</div>
+            `;
 
-            <div class="skill-name">
-                ${tech.name}
-            </div>
-
-            <div class="skill-level">
-                ${tech.level}
-            </div>
-        `;
-
-        carousel.appendChild(skillItem);
-    });
+            carousel.appendChild(skillItem);
+        });
+    }
 }
 
 // ============================================
-// VALIDAÇÃO DE LINKS
+// MODAL DO PROJETO (ACESSÍVEL VIA TECLADO)
 // ============================================
 
-const regex =
-    /^https?:\/\/[a-zA-Z0-9-]+\.github\.io(\/[A-Za-z0-9._-]+)*\/?$/;
+const githubPagesRegex = /^https?:\/\/[a-zA-Z0-9-]+\.github\.io(\/[A-Za-z0-9._-]+)*\/?$/;
 
-// ============================================
-// ABRIR MODAL DO PROJETO
-// ============================================
+function openProjectModal(projectId, opener) {
+    const project = projectsData[projectId];
+    if (!project || !modal) {
+        return;
+    }
+
+    activeProjectId = projectId;
+    lastFocusedElement = opener || document.activeElement;
+
+    modalTitle.textContent = project.title;
+    modalDescription.textContent = project.description;
+
+    modalTech.innerHTML = '';
+    project.technologies.forEach(tech => {
+        const techTag = document.createElement('span');
+        techTag.className = 'tech-tag';
+        techTag.textContent = tech;
+        modalTech.appendChild(techTag);
+    });
+
+    modalDemo.classList.remove('is-disabled');
+    modalDemo.onclick = null;
+    modalDemo.rel = 'noopener noreferrer';
+
+    if (project.demo === "##" || project.demo === "#" || !project.demo) {
+        modalDemo.innerHTML = '<i class="fas fa-clock" aria-hidden="true"></i> <span data-i18n="demoSoon">Demo em Breve</span>';
+        modalDemo.classList.add('is-disabled');
+        modalDemo.removeAttribute('href');
+        modalDemo.setAttribute('aria-disabled', 'true');
+    } else if (githubPagesRegex.test(project.demo)) {
+        modalDemo.href = project.demo;
+        modalDemo.target = "_blank";
+        modalDemo.removeAttribute('aria-disabled');
+        modalDemo.innerHTML = '<i class="fas fa-external-link-alt" aria-hidden="true"></i> <span data-i18n="viewDemo">Ver Demo</span>';
+    } else if (project.demo.includes("youtube.com") || project.demo.includes("youtu.be")) {
+        modalDemo.href = project.demo;
+        modalDemo.target = "_blank";
+        modalDemo.removeAttribute('aria-disabled');
+        modalDemo.innerHTML = '<i class="fab fa-youtube" aria-hidden="true"></i> <span data-i18n="videoPresentation">Ver Vídeo</span>';
+    } else if (/\.(png|jpe?g|webp)$/i.test(project.demo)) {
+        modalDemo.href = project.demo;
+        modalDemo.target = "_blank";
+        modalDemo.removeAttribute('aria-disabled');
+        modalDemo.innerHTML = '<i class="fas fa-chart-column" aria-hidden="true"></i> <span data-i18n="viewDashboard">Ver Dashboard</span>';
+    }
+
+    modalCode.href = project.code;
+    modalCode.target = "_blank";
+    modalCode.rel = "noopener noreferrer";
+    modalCode.innerHTML = '<i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="viewCode">Ver Repositório</span>';
+
+    modal.style.display = 'block';
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    updateModalContent(getCurrentLanguage());
+
+    if (closeModal) {
+        closeModal.focus();
+    }
+}
+
+function closeProjectModal() {
+    if (!modal || modal.style.display !== 'block') {
+        return;
+    }
+
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+
+    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+    }
+}
+
+function getFocusableElements(container) {
+    return Array.from(
+        container.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+    ).filter(el => el.offsetParent !== null);
+}
 
 document.querySelectorAll('.project-card').forEach(card => {
+    card.querySelectorAll('.project-links a').forEach(link => {
+        link.addEventListener('click', e => {
+            e.stopPropagation();
+        });
+    });
+
     card.addEventListener('click', () => {
-        const projectId =
-            card.getAttribute('data-project');
+        openProjectModal(card.getAttribute('data-project'), card);
+    });
 
-        const project =
-            projectsData[projectId];
-
-        if (project) {
-            activeProjectId = projectId;
-
-            modalTitle.textContent =
-                project.title;
-
-            modalDescription.textContent =
-                project.description;
-
-            // Limpar e adicionar tecnologias
-            modalTech.innerHTML = '';
-
-            project.technologies.forEach(tech => {
-                const techTag =
-                    document.createElement('span');
-
-                techTag.className =
-                    'tech-tag';
-
-                techTag.textContent =
-                    tech;
-
-                modalTech.appendChild(
-                    techTag
-                );
-            });
-
-            // Limpar e adicionar responsabilidades
-            modalResponsibilities.innerHTML = '';
-
-            project.responsibilities.forEach(resp => {
-                const respItem =
-                    document.createElement('div');
-
-                respItem.className =
-                    'responsibility-item';
-
-                respItem.innerHTML = `
-                    <i class="fas fa-check-circle"></i>
-                    <span>${resp}</span>
-                `;
-
-                modalResponsibilities.appendChild(
-                    respItem
-                );
-            });
-
-            // ========================================
-            // ATUALIZAR LINK DA DEMO
-            // ========================================
-
-            if (
-                project.demo === "##" ||
-                project.demo === "#" ||
-                !project.demo
-            ) {
-                modalDemo.innerHTML =
-                    '<i class="fas fa-clock"></i> <span data-i18n="demoSoon">Demo em Breve</span>';
-
-                modalDemo.style.background =
-                    '#6c757d';
-
-                modalDemo.style.cursor =
-                    'not-allowed';
-
-                modalDemo.onclick =
-                    function (e) {
-                        e.preventDefault();
-
-                        const currentLang =
-                            localStorage.getItem(
-                                'preferredLanguage'
-                            ) || 'pt';
-
-                        const message =
-                            currentLang === 'pt'
-                                ? '🚧 Demo em desenvolvimento!\nEste projeto ainda não possui versão pública.'
-                                : currentLang === 'en'
-                                    ? '🚧 Demo under development!\nThis project does not have a public version yet.'
-                                    : '🚧 Demo en desarrollo!\nEste proyecto aún no tiene una versión pública.';
-
-                        alert(message);
-                    };
-
-                modalDemo.removeAttribute('href');
+    card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            if (e.target.closest('a')) {
+                return;
             }
-
-            // ========================================
-            // DEMO GITHUB PAGES
-            // ========================================
-
-            if (regex.test(project.demo)) {
-                modalDemo.href =
-                    project.demo;
-
-                modalDemo.target =
-                    "_blank";
-
-                modalDemo.innerHTML =
-                    '<i class="fas fa-external-link-alt"></i> <span data-i18n="viewDemo">Ver Demo</span>';
-
-                modalDemo.style.background =
-                    '';
-
-                modalDemo.style.cursor =
-                    'pointer';
-
-                modalDemo.onclick =
-                    null;
-            }
-
-            // ========================================
-            // DEMO YOUTUBE
-            // ========================================
-
-            if (
-                project.demo.includes("youtube.com") ||
-                project.demo.includes("youtu.be")
-            ) {
-                modalDemo.href =
-                    project.demo;
-
-                modalDemo.target =
-                    "_blank";
-
-                modalDemo.innerHTML =
-                    '<i class="fa-brands fa-youtube"></i> <span data-i18n="videoPresentation">Ver Video</span>';
-
-                modalDemo.style.background =
-                    '';
-
-                modalDemo.style.cursor =
-                    'pointer';
-
-                modalDemo.onclick =
-                    null;
-            }
-
-            // ========================================
-            // DEMO IMAGEM / DASHBOARD
-            // ========================================
-
-            if (
-                /\.(png|jpe?g|webp)$/i.test(
-                    project.demo
-                )
-            ) {
-                modalDemo.href =
-                    project.demo;
-
-                modalDemo.target =
-                    "_blank";
-
-                modalDemo.innerHTML =
-                    '<i class="fas fa-chart-column"></i> <span data-i18n="viewDashboard">Ver Dashboard</span>';
-
-                modalDemo.style.background =
-                    '';
-
-                modalDemo.style.cursor =
-                    'pointer';
-
-                modalDemo.onclick =
-                    null;
-            }
-
-            // ========================================
-            // LINK DO CÓDIGO
-            // ========================================
-
-            modalCode.href =
-                project.code;
-
-            modalCode.target =
-                "_blank";
-
-            modalCode.innerHTML =
-                '<i class="fab fa-github"></i> <span data-i18n="viewCode">Ver Repositório</span>';
-
-            // ========================================
-            // MOSTRAR MODAL
-            // ========================================
-
-            modal.style.display =
-                'block';
-
-            document.body.style.overflow =
-                'hidden';
-
-            // Atualizar textos do modal
-            const currentLang =
-                localStorage.getItem(
-                    'preferredLanguage'
-                ) || 'pt';
-
-            updateModalContent(
-                currentLang
-            );
+            e.preventDefault();
+            openProjectModal(card.getAttribute('data-project'), card);
         }
     });
 });
 
-// ============================================
-// FECHAR MODAL
-// ============================================
-
-if (closeModal && modal) {
-    closeModal.addEventListener(
-        'click',
-        () => {
-            modal.style.display =
-                'none';
-
-            document.body.style.overflow =
-                'auto';
-        }
-    );
+if (closeModal) {
+    closeModal.addEventListener('click', closeProjectModal);
 }
 
-// ============================================
-// FECHAR MODAL AO CLICAR FORA
-// ============================================
+window.addEventListener('click', e => {
+    if (modal && e.target === modal) {
+        closeProjectModal();
+    }
+});
 
-window.addEventListener(
-    'click',
-    (e) => {
-        if (
-            modal &&
-            e.target === modal
-        ) {
-            modal.style.display =
-                'none';
+document.addEventListener('keydown', e => {
+    if (modal && modal.style.display === 'block') {
+        if (e.key === 'Escape') {
+            closeProjectModal();
+            return;
+        }
 
-            document.body.style.overflow =
-                'auto';
+        if (e.key === 'Tab') {
+            const focusables = getFocusableElements(modal);
+            if (focusables.length === 0) {
+                return;
+            }
+
+            const first = focusables[0];
+            const last = focusables[focusables.length - 1];
+
+            if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
+        }
+        return;
+    }
+
+    if (e.key === 'Escape' && navbar && navbar.classList.contains('active')) {
+        navbar.classList.remove('active');
+        updateMenuToggleAccessibility();
+        if (menuToggle) {
+            menuToggle.focus();
         }
     }
-);
+});
 
 // ============================================
-// MENU MOBILE
+// MENU MOBILE & SCROLL-SPY
 // ============================================
 
-const menuToggle =
-    document.querySelector('.menu-toggle');
+function updateMenuToggleAccessibility() {
+    if (!menuToggle || !navbar) {
+        return;
+    }
 
-if (menuToggle) {
-    menuToggle.addEventListener(
-        'click',
-        function () {
-            const navbar =
-                document.querySelector('.navbar');
+    const isOpen = navbar.classList.contains('active');
+    const dict = translations[getCurrentLanguage()] || translations.pt;
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? dict.closeMenuLabel : dict.openMenuLabel);
+}
 
-            navbar.classList.toggle(
-                'active'
-            );
+if (menuToggle && navbar) {
+    menuToggle.addEventListener('click', () => {
+        navbar.classList.toggle('active');
+        updateMenuToggleAccessibility();
+    });
+}
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        if (window.innerWidth <= 992 && navbar) {
+            navbar.classList.remove('active');
+            updateMenuToggleAccessibility();
         }
+
+        document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+        link.classList.add('active');
+    });
+});
+
+function initScrollSpy() {
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    if (!('IntersectionObserver' in window) || sections.length === 0) {
+        return;
+    }
+
+    const observer = new IntersectionObserver(
+        entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const activeId = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === `#${activeId}`);
+                    });
+                }
+            });
+        },
+        { rootMargin: '-35% 0px -55% 0px' }
     );
+
+    sections.forEach(section => observer.observe(section));
 }
 
 // ============================================
-// FECHAR MENU AO CLICAR EM LINK
+// ROLAGEM SUAVE (RESPEITANDO REDUCED MOTION)
 // ============================================
 
-document
-    .querySelectorAll('.nav-links a')
-    .forEach(link => {
-        link.addEventListener(
-            'click',
-            () => {
-                if (
-                    window.innerWidth <= 992
-                ) {
-                    const navbar =
-                        document.querySelector(
-                            '.navbar'
-                        );
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (!targetId || targetId === '#') {
+            return;
+        }
 
-                    if (navbar) {
-                        navbar.classList.remove(
-                            'active'
-                        );
-                    }
-                }
+        const targetElement = document.querySelector(targetId);
+        if (!targetElement) {
+            return;
+        }
 
-                // Atualizar link ativo
-                document
-                    .querySelectorAll(
-                        '.nav-links a'
-                    )
-                    .forEach(a =>
-                        a.classList.remove(
-                            'active'
-                        )
-                    );
-
-                link.classList.add(
-                    'active'
-                );
-            }
-        );
+        e.preventDefault();
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+            top: targetElement.offsetTop - 40,
+            behavior: prefersReducedMotion ? 'auto' : 'smooth'
+        });
     });
+});
 
 // ============================================
-// ANIMAÇÃO SUAVE AO ROLAR
+// PARTÍCULAS (CONDICIONAL A REDUCED MOTION)
 // ============================================
 
-document
-    .querySelectorAll('a[href^="#"]')
-    .forEach(anchor => {
-        anchor.addEventListener(
-            'click',
-            function (e) {
-                e.preventDefault();
+function initParticles() {
+    if (typeof particlesJS !== 'function') {
+        return;
+    }
 
-                const targetId =
-                    this.getAttribute(
-                        'href'
-                    );
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
 
-                if (
-                    targetId === '#'
-                ) {
-                    return;
-                }
-
-                const targetElement =
-                    document.querySelector(
-                        targetId
-                    );
-
-                if (targetElement) {
-                    window.scrollTo({
-                        top:
-                            targetElement.offsetTop -
-                            80,
-
-                        behavior:
-                            'smooth'
-                    });
-                }
-            }
-        );
-    });
-
-// ============================================
-// INICIALIZAR PARTÍCULAS
-// ============================================
-
-particlesJS(
-    'particles-js',
-    {
+    particlesJS('particles-js', {
         particles: {
             number: {
-                value: 80,
-
-                density: {
-                    enable: true,
-                    value_area: 800
-                }
+                value: 60,
+                density: { enable: true, value_area: 900 }
             },
-
-            color: {
-                value: "#9b59b6"
-            },
-
+            color: { value: "#9678b6" },
             shape: {
                 type: "circle",
-
-                stroke: {
-                    width: 0,
-                    color: "#000000"
-                }
+                stroke: { width: 0, color: "#000000" }
             },
-
             opacity: {
-                value: 0.5,
+                value: 0.45,
                 random: true,
-
-                anim: {
-                    enable: true,
-                    speed: 1,
-                    opacity_min: 0.1,
-                    sync: false
-                }
+                anim: { enable: true, speed: 1, opacity_min: 0.1, sync: false }
             },
-
             size: {
                 value: 3,
                 random: true,
-
-                anim: {
-                    enable: true,
-                    speed: 2,
-                    size_min: 0.1,
-                    sync: false
-                }
+                anim: { enable: true, speed: 2, size_min: 0.5, sync: false }
             },
-
             line_linked: {
                 enable: true,
                 distance: 150,
-                color: "#8e44ad",
-                opacity: 0.4,
+                color: "#8ac6d1",
+                opacity: 0.3,
                 width: 1
             },
-
             move: {
                 enable: true,
                 speed: 1,
@@ -1136,60 +920,108 @@ particlesJS(
                 random: true,
                 straight: false,
                 out_mode: "out",
-                bounce: false,
-
-                attract: {
-                    enable: false,
-                    rotateX: 600,
-                    rotateY: 1200
-                }
+                bounce: false
             }
         },
-
         interactivity: {
             detect_on: "canvas",
-
             events: {
-                onhover: {
-                    enable: true,
-                    mode: "grab"
-                },
-
-                onclick: {
-                    enable: true,
-                    mode: "push"
-                },
-
+                onhover: { enable: true, mode: "grab" },
+                onclick: { enable: false, mode: "push" },
                 resize: true
             },
-
             modes: {
-                grab: {
-                    distance: 140,
-
-                    line_linked: {
-                        opacity: 1
-                    }
-                },
-
-                push: {
-                    particles_nb: 4
-                }
+                grab: { distance: 140, line_linked: { opacity: 0.8 } }
             }
         },
-
         retina_detect: true
+    });
+}
+
+// ============================================
+// TELA DE LOADING RETRO
+// ============================================
+
+function initRetroLoader() {
+    const loader = document.getElementById('retroLoader');
+    const progressEl = document.getElementById('loaderProgress');
+    const percentEl = document.getElementById('loaderPercent');
+    const statusEl = document.getElementById('loaderStatus');
+
+    if (!loader) {
+        return;
     }
-);
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        loader.style.display = 'none';
+        loader.setAttribute('aria-hidden', 'true');
+        return;
+    }
+
+    let finished = false;
+    const timers = [];
+
+    const finishLoader = () => {
+        if (finished) {
+            return;
+        }
+        finished = true;
+        timers.forEach(clearTimeout);
+        loader.classList.add('is-hidden');
+        loader.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        setTimeout(() => {
+            loader.style.display = 'none';
+        }, 260);
+    };
+
+    document.body.style.overflow = 'hidden';
+
+    const steps = [
+        { pct: 25, delay: 550 },
+        { pct: 55, delay: 1350 },
+        { pct: 85, delay: 2200 },
+        { pct: 100, delay: 2850 }
+    ];
+
+    steps.forEach(step => {
+        const timerId = setTimeout(() => {
+            if (finished) {
+                return;
+            }
+            if (progressEl) {
+                progressEl.style.width = `${step.pct}%`;
+            }
+            if (percentEl) {
+                percentEl.textContent = `${step.pct}%`;
+            }
+            if (step.pct === 100 && statusEl) {
+                const dict = translations[getCurrentLanguage()] || translations.pt;
+                statusEl.textContent = dict.loadingReady;
+            }
+        }, step.delay);
+        timers.push(timerId);
+    });
+
+    timers.push(setTimeout(finishLoader, 3280));
+
+    loader.addEventListener('click', finishLoader, { once: true });
+    document.addEventListener('keydown', function onKey(e) {
+        if (e.key === 'Escape') {
+            finishLoader();
+            document.removeEventListener('keydown', onKey);
+        }
+    });
+}
 
 // ============================================
 // INICIALIZAÇÃO GERAL
 // ============================================
 
-document.addEventListener(
-    'DOMContentLoaded',
-    function () {
-        initLanguageSystem();
-        initInfiniteCarousel();
-    }
-);
+document.addEventListener('DOMContentLoaded', () => {
+    initLanguageSystem();
+    initRetroLoader();
+    initInfiniteCarousel();
+    initScrollSpy();
+    initParticles();
+});
