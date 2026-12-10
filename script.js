@@ -527,7 +527,7 @@ const projectsData = {
             "Identificação do Potássio (K) como a melhor variável individual (F1 = 0,239), ajudando a priorizar análises de solo de menor custo"
         ],
         demo: "assets/mockups/agriculture-f1.svg",
-        code: ""
+        code: "https://github.com/alexandregg1/Project-Predictive-Modeling-for-Agriculture---DataCamp"
     }
 };
 
