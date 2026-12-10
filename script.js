@@ -88,10 +88,14 @@ const translations = {
         cert7Meta: "365 Careers · 5h",
 
         // Sobre Mim
-        aboutTitle: "Analista de Dados Júnior & Bacharel em Ciência da Computação",
-        aboutText1: "Analista de Dados Júnior com experiência prática em SQL, Power BI, Python e R, atuando na transformação de dados em análises, dashboards e insights para apoiar decisões de negócio. Minha formação em Ciência da Computação pela UNINOVE, somada à experiência em TI, me dá uma visão técnica sobre infraestrutura, automação, integração de sistemas e qualidade da informação.",
-        aboutText2: "Atualmente atuo como Analista de T.I., trabalhando com suporte, hardware, infraestrutura e integração de sistemas, enquanto aplico análise de dados e automação para identificar padrões, organizar informações e melhorar processos. Em projetos de Data Analytics, já trabalhei com bases de 12 mil+ registros e desenvolvi um dashboard no Power BI que consolida 4 dimensões de negócio em uma única interface, reduzindo de horas para segundos o tempo de consolidação de relatórios.",
-        aboutText3: "Também desenvolvi um modelo preditivo para prever o vencedor de partidas de League of Legends aos 10 minutos de jogo, utilizando engenharia de variáveis, seleção de features e validação do modelo em R e Python, alcançando 89% de acurácia. Meu diferencial é combinar análise de dados com visão de desenvolvimento e TI, e busco oportunidades como Analista de Dados Júnior onde eu possa unir análise, visualização, SQL, programação e visão técnica para resolver problemas de negócio.",
+        aboutTitle: "Analista de Dados Júnior & Estudante de Ciência da Computação",
+        aboutText1: "Uno minha formação em andamento em Ciência da Computação (UNINOVE) e experiência prática em TI para ir além dos gráficos: entendo infraestrutura, automação e qualidade da informação de ponta a ponta.",
+        aboutText2: "Busco oportunidades como Analista de Dados Júnior para transformar dados em dashboards, análises e modelos preditivos que apoiem decisões reais de negócio.",
+        aboutBaseLabel: "Base",
+        aboutBaseValue: "São Paulo, Brasil",
+        aboutEduLabel: "Formação",
+        aboutEduValue: "Ciência da Computação — UNINOVE (Em andamento)",
+        aboutStackLabel: "Stack",
         letsTalk: "Vamos Conversar",
 
         // Contato
@@ -199,10 +203,14 @@ const translations = {
         cert7Meta: "365 Careers · 5h",
 
         // About Me
-        aboutTitle: "Junior Data Analyst & Computer Science Graduate",
-        aboutText1: "I'm a Junior Data Analyst with hands-on experience in SQL, Power BI, Python and R, turning data into analyses, dashboards and insights that support business decisions. My background in Computer Science (UNINOVE), combined with IT experience, gives me a technical view of infrastructure, automation, systems integration and data quality.",
-        aboutText2: "I currently work as an IT Analyst, handling support, hardware, infrastructure and systems integration, while applying data analysis and automation to spot patterns, organize information and improve processes. In Data Analytics projects, I've worked with datasets of 12,000+ records and built a Power BI dashboard consolidating 4 business dimensions into a single interface, cutting report consolidation time from hours to seconds.",
-        aboutText3: "I also built a predictive model to forecast the winner of League of Legends matches at the 10-minute mark, using feature engineering, feature selection and model validation in R and Python, reaching 89% accuracy. My edge is combining data analysis with a development and IT mindset — I'm looking for Junior Data Analyst opportunities where I can bring together analysis, visualization, SQL, programming and technical insight to solve business problems.",
+        aboutTitle: "Junior Data Analyst & Computer Science Student",
+        aboutText1: "I combine my ongoing Computer Science degree (UNINOVE) and hands-on IT experience to go beyond charts: I understand infrastructure, automation and end-to-end data quality.",
+        aboutText2: "I'm looking for Junior Data Analyst opportunities to turn data into dashboards, analyses and predictive models that support real business decisions.",
+        aboutBaseLabel: "Base",
+        aboutBaseValue: "São Paulo, Brazil",
+        aboutEduLabel: "Education",
+        aboutEduValue: "Computer Science — UNINOVE (In progress)",
+        aboutStackLabel: "Stack",
         letsTalk: "Let's Talk",
 
         // Contact
@@ -310,10 +318,14 @@ const translations = {
         cert7Meta: "365 Careers · 5h",
 
         // Sobre Mí
-        aboutTitle: "Analista de Datos Júnior & Graduado en Ciencias de la Computación",
-        aboutText1: "Soy Analista de Datos Júnior con experiencia práctica en SQL, Power BI, Python y R, transformando datos en análisis, dashboards e insights que apoyan decisiones de negocio. Mi formación en Ciencias de la Computación (UNINOVE), sumada a mi experiencia en TI, me da una visión técnica sobre infraestructura, automatización, integración de sistemas y calidad de la información.",
-        aboutText2: "Actualmente trabajo como Analista de TI, encargándome de soporte, hardware, infraestructura e integración de sistemas, mientras aplico análisis de datos y automatización para identificar patrones, organizar información y mejorar procesos. En proyectos de Data Analytics, trabajé con bases de más de 12 mil registros y desarrollé un dashboard en Power BI que consolida 4 dimensiones de negocio en una sola interfaz, reduciendo de horas a segundos el tiempo de consolidación de informes.",
-        aboutText3: "También desarrollé un modelo predictivo para anticipar al ganador de partidas de League of Legends a los 10 minutos de juego, utilizando ingeniería de variables, selección de features y validación del modelo en R y Python, alcanzando un 89% de precisión. Mi diferencial es combinar el análisis de datos con una visión de desarrollo y TI; busco oportunidades como Analista de Datos Júnior donde pueda unir análisis, visualización, SQL, programación y visión técnica para resolver problemas de negocio.",
+        aboutTitle: "Analista de Datos Júnior & Estudiante de Ciencias de la Computación",
+        aboutText1: "Combino mi formación en curso en Ciencias de la Computación (UNINOVE) y experiencia práctica en TI para ir más allá de los gráficos: entiendo infraestructura, automatización y calidad de la información de punta a punta.",
+        aboutText2: "Busco oportunidades como Analista de Datos Júnior para transformar datos en dashboards, análisis y modelos predictivos que respalden decisiones reales de negocio.",
+        aboutBaseLabel: "Base",
+        aboutBaseValue: "São Paulo, Brasil",
+        aboutEduLabel: "Formación",
+        aboutEduValue: "Ciencias de la Computación — UNINOVE (En curso)",
+        aboutStackLabel: "Stack",
         letsTalk: "Hablemos",
 
         // Contacto
