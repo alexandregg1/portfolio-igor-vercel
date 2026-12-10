@@ -673,6 +673,18 @@ p {
     color: var(--accent);
 }
 
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 4px;
+    color: var(--text-secondary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
 /* Modal de Projetos */
 .modal {
     display: none;

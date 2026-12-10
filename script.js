@@ -46,10 +46,14 @@ const translations = {
         project4Title: "Lumi - Plataforma de Análise de Currículos com IA",
         project4Desc: "Desenvolvimento de um site para análise automatizada de currículos com integração da Gemini AI para fornecer feedback inteligente sobre candidaturas.",
 
+        project5Title: "Modelagem Preditiva para Agricultura",
+        project5Desc: "Projeto de Machine Learning com 2.200 amostras de solo (N, P, K e pH) que utiliza Regressão Logística Multinomial para prever a cultura ideal e identificar o Potássio (K) como a variável mais determinante (F1-score: 0,239).",
+
         // Links dos projetos
         videoPresentation: "Vídeo Apresentativo",
         demo: "Demo",
         code: "Repositório",
+        repoSoon: "Repositório em Breve",
 
         // Experiência
         exp1Date: "ABR 2025 – ATUAL",
@@ -153,10 +157,14 @@ const translations = {
         project4Title: "Lumi - AI-Powered Resume Analysis Platform",
         project4Desc: "Development of a website for automated resume analysis with Gemini AI integration to provide intelligent feedback on job applications.",
 
+        project5Title: "Predictive Modeling for Agriculture",
+        project5Desc: "Machine Learning project using 2,200 soil samples (N, P, K and pH) and Multinomial Logistic Regression to predict the optimal crop and identify Potassium (K) as the strongest single predictive feature (weighted F1-score: 0.239).",
+
         // Project Links
         videoPresentation: "Presentation Video",
         demo: "Demo",
         code: "Repository",
+        repoSoon: "Repository Coming Soon",
 
         // Experience
         exp1Date: "APR 2025 – PRESENT",
@@ -260,10 +268,14 @@ const translations = {
         project4Title: "Lumi - Plataforma de Análisis de Currículos con IA",
         project4Desc: "Desarrollo de un sitio web para el análisis automatizado de currículos con integración de Gemini AI para proporcionar feedback inteligente sobre candidaturas.",
 
+        project5Title: "Modelado Predictivo para Agricultura",
+        project5Desc: "Proyecto de Machine Learning con 2.200 muestras de suelo (N, P, K y pH) que utiliza Regresión Logística Multinomial para predecir el cultivo ideal e identificar el Potasio (K) como la variable más determinante (F1-score: 0,239).",
+
         // Enlaces de proyectos
         videoPresentation: "Video Presentación",
         demo: "Demo",
         code: "Repositorio",
+        repoSoon: "Repositorio Próximamente",
 
         // Experiencia
         exp1Date: "ABR 2025 – ACTUAL",
@@ -503,6 +515,19 @@ const projectsData = {
         ],
         demo: "https://www.youtube.com/watch?v=1DIdJb87a-A",
         code: "https://github.com/SabrynaRodrigues/lumi_project/tree/consumindoAPI"
+    },
+    5: {
+        title: "Modelagem Preditiva para Agricultura",
+        description: "Projeto de Machine Learning (DataCamp) aplicado à agricultura de precisão para prever a cultura ideal com base em 2.200 amostras de solo e selecionar a métrica de maior impacto preditivo.",
+        technologies: ["Python", "Pandas", "Scikit-learn", "Machine Learning"],
+        responsibilities: [
+            "Exploração de 2.200 registros de métricas do solo (N, P, K e pH) e verificação de valores ausentes",
+            "Divisão estratificada de treino e teste (80/20) e treinamento de modelos de Regressão Logística Multinomial por variável",
+            "Avaliação comparativa via F1-score ponderado (weighted) para classificar múltiplas culturas",
+            "Identificação do Potássio (K) como a melhor variável individual (F1 = 0,239), ajudando a priorizar análises de solo de menor custo"
+        ],
+        demo: "assets/mockups/agriculture-f1.svg",
+        code: ""
     }
 };
 
@@ -511,7 +536,8 @@ const projectResponsibilitiesTranslations = {
         1: projectsData[1].responsibilities,
         2: projectsData[2].responsibilities,
         3: projectsData[3].responsibilities,
-        4: projectsData[4].responsibilities
+        4: projectsData[4].responsibilities,
+        5: projectsData[5].responsibilities
     },
     en: {
         1: [
@@ -535,6 +561,12 @@ const projectResponsibilitiesTranslations = {
         ],
         4: [
             "Built the responsive front end using HTML, CSS and JavaScript"
+        ],
+        5: [
+            "Explored 2,200 soil measurement records (N, P, K and pH) and checked for missing values",
+            "Split the dataset into train/test sets (80/20) and trained Multinomial Logistic Regression models per feature",
+            "Evaluated multiclass crop classification performance using weighted F1-score",
+            "Identified Potassium (K) as the strongest single predictor (F1 = 0.239), helping farmers prioritize soil testing budgets"
         ]
     },
     es: {
@@ -559,6 +591,12 @@ const projectResponsibilitiesTranslations = {
         ],
         4: [
             "Desarrollo del front-end responsivo con HTML, CSS y JavaScript"
+        ],
+        5: [
+            "Exploración de 2.200 registros de métricas del suelo (N, P, K y pH) y verificación de valores faltantes",
+            "División de datos en entrenamiento y prueba (80/20) y entrenamiento de modelos de Regresión Logística Multinomial por variable",
+            "Evaluación comparativa de clasificación multiclase mediante F1-score ponderado",
+            "Identificación del Potasio (K) como la mejor variable predictiva individual (F1 = 0,239) para optimizar costos de análisis de suelo"
         ]
     }
 };
@@ -677,17 +715,26 @@ function openProjectModal(projectId, opener) {
         modalDemo.target = "_blank";
         modalDemo.removeAttribute('aria-disabled');
         modalDemo.innerHTML = '<i class="fab fa-youtube" aria-hidden="true"></i> <span data-i18n="videoPresentation">Ver Vídeo</span>';
-    } else if (/\.(png|jpe?g|webp)$/i.test(project.demo)) {
+    } else if (/\.(png|jpe?g|webp|svg)$/i.test(project.demo)) {
         modalDemo.href = project.demo;
         modalDemo.target = "_blank";
         modalDemo.removeAttribute('aria-disabled');
         modalDemo.innerHTML = '<i class="fas fa-chart-column" aria-hidden="true"></i> <span data-i18n="viewDashboard">Ver Dashboard</span>';
     }
 
-    modalCode.href = project.code;
-    modalCode.target = "_blank";
-    modalCode.rel = "noopener noreferrer";
-    modalCode.innerHTML = '<i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="viewCode">Ver Repositório</span>';
+    modalCode.classList.remove('is-disabled');
+    if (project.code) {
+        modalCode.href = project.code;
+        modalCode.target = "_blank";
+        modalCode.rel = "noopener noreferrer";
+        modalCode.removeAttribute('aria-disabled');
+        modalCode.innerHTML = '<i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="viewCode">Ver Repositório</span>';
+    } else {
+        modalCode.removeAttribute('href');
+        modalCode.classList.add('is-disabled');
+        modalCode.setAttribute('aria-disabled', 'true');
+        modalCode.innerHTML = '<i class="fas fa-clock" aria-hidden="true"></i> <span data-i18n="repoSoon">Repositório em Breve</span>';
+    }
 
     modal.style.display = 'block';
     modal.setAttribute('aria-hidden', 'false');
