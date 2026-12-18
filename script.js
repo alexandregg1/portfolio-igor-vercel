@@ -86,6 +86,8 @@ const translations = {
         cert6Meta: "Felipe Mafra · 5,5h",
         cert7Date: "SET 2026",
         cert7Meta: "365 Careers · 5h",
+        cert8Date: "SET 2026",
+        cert8Meta: "Certificado de Curso · Google Career Certificates",
 
         // Sobre Mim
         aboutTitle: "Analista de Dados Júnior & Estudante de Ciência da Computação",
@@ -201,6 +203,8 @@ const translations = {
         cert6Meta: "Felipe Mafra · 5.5h",
         cert7Date: "SEP 2026",
         cert7Meta: "365 Careers · 5h",
+        cert8Date: "SEP 2026",
+        cert8Meta: "Course Certificate · Google Career Certificates",
 
         // About Me
         aboutTitle: "Junior Data Analyst & Computer Science Student",
@@ -316,6 +320,8 @@ const translations = {
         cert6Meta: "Felipe Mafra · 5,5h",
         cert7Date: "SEP 2026",
         cert7Meta: "365 Careers · 5h",
+        cert8Date: "SEP 2026",
+        cert8Meta: "Certificado de Curso · Google Career Certificates",
 
         // Sobre Mí
         aboutTitle: "Analista de Datos Júnior & Estudiante de Ciencias de la Computación",
@@ -618,6 +624,7 @@ const projectResponsibilitiesTranslations = {
 // ============================================
 
 const technologies = [
+    { name: "Data Analytics", icon: "fas fa-chart-pie", level: "Google · Insights" },
     { name: "SQL", icon: "fas fa-database", level: "PostgreSQL · Oracle" },
     { name: "Power BI", icon: "fas fa-chart-bar", level: "Dashboards · DAX" },
     { name: "Python", icon: "fab fa-python", level: "Analytics · ML" },
@@ -1037,10 +1044,10 @@ function initRetroLoader() {
     document.body.style.overflow = 'hidden';
 
     const steps = [
-        { pct: 25, delay: 550 },
-        { pct: 55, delay: 1350 },
-        { pct: 85, delay: 2200 },
-        { pct: 100, delay: 2850 }
+        { pct: 25, delay: 350 },
+        { pct: 55, delay: 820 },
+        { pct: 85, delay: 1320 },
+        { pct: 100, delay: 1700 }
     ];
 
     steps.forEach(step => {
@@ -1062,7 +1069,7 @@ function initRetroLoader() {
         timers.push(timerId);
     });
 
-    timers.push(setTimeout(finishLoader, 3280));
+    timers.push(setTimeout(finishLoader, 2000));
 
     loader.addEventListener('click', finishLoader, { once: true });
     document.addEventListener('keydown', function onKey(e) {
